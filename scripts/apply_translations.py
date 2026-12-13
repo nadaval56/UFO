@@ -35,6 +35,8 @@ AGENCY_HE: dict[str, str] = {
     "Department of Energy": "משרד האנרגיה",
     "Office of the Director of National Intelligence": "משרד מנהל המודיעין הלאומי",
     "Local Law Enforcement": "רשויות אכיפת חוק מקומיות",
+    "Federal Aviation Administration": "מינהל התעופה הפדרלי",
+    "National Archives and Records Administration": "הארכיון הלאומי של ארה\"ב",
 }
 
 # ---------------------------------------------------------------------------
