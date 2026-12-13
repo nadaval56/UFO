@@ -41,6 +41,7 @@ this site as the Hebrew translation.
 - [עב"מים מעל מתקני גרעין: מאוק רידג' ולוס אלמוס ועד פנטקס](https://pursue.co.il/topics/nuclear.html)
 - [עצמים משולשים: עדויות על כלי טיס בצורת משולש בארכיון](https://pursue.co.il/topics/triangles.html)
 - [סרטוני העב"מים הרשמיים של הפנטגון: כל הסרטונים וההקלטות](https://pursue.co.il/topics/videos.html)
+- [עב"מים מעל וושינגטון, קיץ 1952: המכ"ם, המיירטים ומסיבת העיתונאים](https://pursue.co.il/topics/washington-1952.html)
 
 ## Releases
 - Release 01 - 2026-05-08: 158 files - https://pursue.co.il/archive.html#release_01
