@@ -15467,5 +15467,293 @@
       "width": 122,
       "height": 92
     }
+  },
+  "1032662": {
+    "id": "video:1032662",
+    "type": "video",
+    "title": "DOW-UAP-PR173, General Samford Press Conference, Part 3, Washington, D.C., 1952",
+    "description": "This audio recording contains the concluding portion of the July 29, 1952, U.S. Air Force press conference. General Samford emphasizes the need for instrumented measurements and technically useful reports, discusses an unresolved observation by an interceptor pilot, and responds to questions about reported correlations between radar indications and lights observed by airline pilots. The discussion also addresses the absence of consistent characteristics among unresolved reports, the release of information, allegations involving secret U.S. weapons, and the Air Force’s military aircraft interception activity over the Washington area. Major General Roger M. Ramey explains that military aircraft were dispatched when radar operators established a track suitable for interception.",
+    "keywords": "UAPVIDEOS, AARO121126",
+    "date_published": "2026-12-11T07:16:52-05:00",
+    "date": "1952-07-29T00:00:00-04:00",
+    "category": "Briefings",
+    "unit_id": "8597",
+    "unit_name": "All Domain Anomaly Resolution Office",
+    "branch": "Civilian",
+    "timestamp": "2026-12-11T07:38:17-05:00",
+    "image": "https://d1ldvf68ux039x.cloudfront.net/thumbs/frames/video/2612/1032662/DOD_112206747.0000001/2000w_q95.jpg",
+    "url": "https://www.dvidshub.net/video/1032662/dow-uap-pr173-general-samford-press-conference-part-3-washington-dc-1952",
+    "credit": "Courtesy",
+    "location": {
+      "city": "",
+      "state": "District of Columbia",
+      "country": "United States",
+      "state_abbreviation": "DC",
+      "country_abbreviation": "US"
+    },
+    "time_start": 0,
+    "virin": "",
+    "duration": 973,
+    "aspect_ratio": "16:9",
+    "files": [
+      {
+        "src": "https://d34w7g4gy10iej.cloudfront.net/video/2612/DOD_112206747/DOD_112206747.mp4",
+        "type": "video/mp4",
+        "height": 1080,
+        "width": 1920,
+        "size": 149819761,
+        "bitrate": 0
+      },
+      {
+        "src": "https://d34w7g4gy10iej.cloudfront.net/video/2612/DOD_112206747/DOD_112206747-1920x1080-9000k.mp4",
+        "type": "video/mp4",
+        "height": 1080,
+        "width": 1920,
+        "size": 151613043,
+        "bitrate": 0
+      },
+      {
+        "src": "https://d34w7g4gy10iej.cloudfront.net/video/2612/DOD_112206747/DOD_112206747-1920x1080-6000k.mp4",
+        "type": "video/mp4",
+        "height": 1080,
+        "width": 1920,
+        "size": 123374332,
+        "bitrate": 0
+      },
+      {
+        "src": "https://d34w7g4gy10iej.cloudfront.net/video/2612/DOD_112206747/DOD_112206747-1280x720-3000k.mp4",
+        "type": "video/mp4",
+        "height": 720,
+        "width": 1280,
+        "size": 97045475,
+        "bitrate": 0
+      },
+      {
+        "src": "https://d34w7g4gy10iej.cloudfront.net/video/2612/DOD_112206747/DOD_112206747-1024x576-2000k.mp4",
+        "type": "video/mp4",
+        "height": 576,
+        "width": 1024,
+        "size": 78253214,
+        "bitrate": 0
+      },
+      {
+        "src": "https://d34w7g4gy10iej.cloudfront.net/video/2612/DOD_112206747/DOD_112206747-512x288-1000k.mp4",
+        "type": "video/mp4",
+        "height": 288,
+        "width": 512,
+        "size": 48105707,
+        "bitrate": 0
+      },
+      {
+        "src": "https://d34w7g4gy10iej.cloudfront.net/video/2612/DOD_112206747/DOD_112206747-256x144-1000k.mp4",
+        "type": "video/mp4",
+        "height": 144,
+        "width": 256,
+        "size": 28023004,
+        "bitrate": 0
+      }
+    ],
+    "hls_url": "https://api.dvidshub.net/hls/video/1032662.m3u8",
+    "closed_caption_urls": {
+      "srt": "https://api.dvidshub.net/closed-captions/get?asset_id=video:1032662&format=srt",
+      "webvtt": "https://api.dvidshub.net/closed-captions/get?asset_id=video:1032662&format=webvtt"
+    },
+    "thumbnail": {
+      "url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/frames/video/2612/1032662/DOD_112206747.0000001/122x92_q95.jpg",
+      "width": 122,
+      "height": 92
+    }
+  },
+  "1032660": {
+    "id": "video:1032660",
+    "type": "video",
+    "title": "DOW-UAP-PR172, General Samford Press Conference, Part 2, Washington, D.C., 1952",
+    "description": "This audio recording continues the July 29, 1952, U.S. Air Force press conference. General Samford and other Air Force officials discuss proposed methods for collecting more precise data, including cameras equipped with diffraction gratings and a continuously operating Schmidt telescope. Reporters question whether temperature inversions caused the recent Washington-area radar and visual reports. Air Force representatives distinguish between established atmospheric effects on radar propagation and less certain theories involving visible-light refraction, while describing the Air Technical Intelligence Center’s process for evaluating reports against known aircraft, balloons, astronomical objects, and meteorological conditions.",
+    "keywords": "UAPVIDEOS, AARO121126",
+    "date_published": "2026-12-11T07:16:52-05:00",
+    "date": "1952-07-29T00:00:00-04:00",
+    "category": "Briefings",
+    "unit_id": "8597",
+    "unit_name": "All Domain Anomaly Resolution Office",
+    "branch": "Civilian",
+    "timestamp": "2026-12-11T07:38:27-05:00",
+    "image": "https://d1ldvf68ux039x.cloudfront.net/thumbs/frames/video/2612/1032660/DOD_112206725.0000001/2000w_q95.jpg",
+    "url": "https://www.dvidshub.net/video/1032660/dow-uap-pr172-general-samford-press-conference-part-2-washington-dc-1952",
+    "credit": "Courtesy",
+    "location": {
+      "city": "",
+      "state": "District of Columbia",
+      "country": "United States",
+      "state_abbreviation": "DC",
+      "country_abbreviation": "US"
+    },
+    "time_start": 0,
+    "virin": "",
+    "duration": 2033,
+    "aspect_ratio": "16:9",
+    "files": [
+      {
+        "src": "https://d34w7g4gy10iej.cloudfront.net/video/2612/DOD_112206725/DOD_112206725.mp4",
+        "type": "video/mp4",
+        "height": 1080,
+        "width": 1920,
+        "size": 280705274,
+        "bitrate": 0
+      },
+      {
+        "src": "https://d34w7g4gy10iej.cloudfront.net/video/2612/DOD_112206725/DOD_112206725-1920x1080-9000k.mp4",
+        "type": "video/mp4",
+        "height": 1080,
+        "width": 1920,
+        "size": 285004822,
+        "bitrate": 0
+      },
+      {
+        "src": "https://d34w7g4gy10iej.cloudfront.net/video/2612/DOD_112206725/DOD_112206725-1920x1080-6000k.mp4",
+        "type": "video/mp4",
+        "height": 1080,
+        "width": 1920,
+        "size": 232490881,
+        "bitrate": 0
+      },
+      {
+        "src": "https://d34w7g4gy10iej.cloudfront.net/video/2612/DOD_112206725/DOD_112206725-1280x720-3000k.mp4",
+        "type": "video/mp4",
+        "height": 720,
+        "width": 1280,
+        "size": 186052840,
+        "bitrate": 0
+      },
+      {
+        "src": "https://d34w7g4gy10iej.cloudfront.net/video/2612/DOD_112206725/DOD_112206725-1024x576-2000k.mp4",
+        "type": "video/mp4",
+        "height": 576,
+        "width": 1024,
+        "size": 150518951,
+        "bitrate": 0
+      },
+      {
+        "src": "https://d34w7g4gy10iej.cloudfront.net/video/2612/DOD_112206725/DOD_112206725-512x288-1000k.mp4",
+        "type": "video/mp4",
+        "height": 288,
+        "width": 512,
+        "size": 92919885,
+        "bitrate": 0
+      },
+      {
+        "src": "https://d34w7g4gy10iej.cloudfront.net/video/2612/DOD_112206725/DOD_112206725-256x144-1000k.mp4",
+        "type": "video/mp4",
+        "height": 144,
+        "width": 256,
+        "size": 54277507,
+        "bitrate": 0
+      }
+    ],
+    "hls_url": "https://api.dvidshub.net/hls/video/1032660.m3u8",
+    "closed_caption_urls": {
+      "srt": "https://api.dvidshub.net/closed-captions/get?asset_id=video:1032660&format=srt",
+      "webvtt": "https://api.dvidshub.net/closed-captions/get?asset_id=video:1032660&format=webvtt"
+    },
+    "thumbnail": {
+      "url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/frames/video/2612/1032660/DOD_112206725.0000001/122x92_q95.jpg",
+      "width": 122,
+      "height": 92
+    }
+  },
+  "1032655": {
+    "id": "video:1032655",
+    "type": "video",
+    "title": "DOW-UAP-PR171, General Samford Press Conference, Part 1, Washington, D.C., 1952",
+    "description": "This audio recording contains the opening portion of a July 29, 1952, U.S. Air Force press conference concerning unidentified flying object reports, including recent radar and visual observations in the Washington, D.C., area. Major General John A. Samford, Director of Intelligence, explains the Air Force’s responsibility to evaluate unidentified flying objects for potential threats and discusses the limitations created by reports that lack objective measurements. During the question-and-answer session, General Samford and other Air Force officials address radar returns, military aircraft interceptor activity, temperature inversions, reflected ground targets, and other possible explanations for the Washington-area reports.",
+    "keywords": "UAPVIDEOS, AARO121126",
+    "date_published": "2026-12-11T07:16:52-05:00",
+    "date": "1952-07-29T00:00:00-04:00",
+    "category": "Briefings",
+    "unit_id": "8597",
+    "unit_name": "All Domain Anomaly Resolution Office",
+    "branch": "Civilian",
+    "timestamp": "2026-12-11T07:38:36-05:00",
+    "image": "https://d1ldvf68ux039x.cloudfront.net/thumbs/frames/video/2612/1032655/DOD_112206708.0000001/2000w_q95.jpg",
+    "url": "https://www.dvidshub.net/video/1032655/dow-uap-pr171-general-samford-press-conference-part-1-washington-dc-1952",
+    "credit": "Courtesy",
+    "location": {
+      "city": "",
+      "state": "District of Columbia",
+      "country": "United States",
+      "state_abbreviation": "DC",
+      "country_abbreviation": "US"
+    },
+    "time_start": 0,
+    "virin": "",
+    "duration": 1761,
+    "aspect_ratio": "16:9",
+    "files": [
+      {
+        "src": "https://d34w7g4gy10iej.cloudfront.net/video/2612/DOD_112206708/DOD_112206708.mp4",
+        "type": "video/mp4",
+        "height": 1080,
+        "width": 1920,
+        "size": 214419840,
+        "bitrate": 0
+      },
+      {
+        "src": "https://d34w7g4gy10iej.cloudfront.net/video/2612/DOD_112206708/DOD_112206708-1920x1080-9000k.mp4",
+        "type": "video/mp4",
+        "height": 1080,
+        "width": 1920,
+        "size": 218486386,
+        "bitrate": 0
+      },
+      {
+        "src": "https://d34w7g4gy10iej.cloudfront.net/video/2612/DOD_112206708/DOD_112206708-1920x1080-6000k.mp4",
+        "type": "video/mp4",
+        "height": 1080,
+        "width": 1920,
+        "size": 178705300,
+        "bitrate": 0
+      },
+      {
+        "src": "https://d34w7g4gy10iej.cloudfront.net/video/2612/DOD_112206708/DOD_112206708-1280x720-3000k.mp4",
+        "type": "video/mp4",
+        "height": 720,
+        "width": 1280,
+        "size": 143635766,
+        "bitrate": 0
+      },
+      {
+        "src": "https://d34w7g4gy10iej.cloudfront.net/video/2612/DOD_112206708/DOD_112206708-1024x576-2000k.mp4",
+        "type": "video/mp4",
+        "height": 576,
+        "width": 1024,
+        "size": 116909154,
+        "bitrate": 0
+      },
+      {
+        "src": "https://d34w7g4gy10iej.cloudfront.net/video/2612/DOD_112206708/DOD_112206708-512x288-1000k.mp4",
+        "type": "video/mp4",
+        "height": 288,
+        "width": 512,
+        "size": 72812027,
+        "bitrate": 0
+      },
+      {
+        "src": "https://d34w7g4gy10iej.cloudfront.net/video/2612/DOD_112206708/DOD_112206708-256x144-1000k.mp4",
+        "type": "video/mp4",
+        "height": 144,
+        "width": 256,
+        "size": 43151637,
+        "bitrate": 0
+      }
+    ],
+    "hls_url": "https://api.dvidshub.net/hls/video/1032655.m3u8",
+    "closed_caption_urls": {
+      "srt": "https://api.dvidshub.net/closed-captions/get?asset_id=video:1032655&format=srt",
+      "webvtt": "https://api.dvidshub.net/closed-captions/get?asset_id=video:1032655&format=webvtt"
+    },
+    "thumbnail": {
+      "url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/frames/video/2612/1032655/DOD_112206708.0000001/122x92_q95.jpg",
+      "width": 122,
+      "height": 92
+    }
   }
 }
